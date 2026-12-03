@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="DS-PhdRQhh0yqIky-z-s">
+    <mxGraphModel dx="3468" dy="1441" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;flowchart TB\n  K[\&quot;Клиент&lt;br/&gt;[Адам]\&quot;]\n  A[\&quot;Компания әкімшісі&lt;br/&gt;[Адам]\&quot;]\n  SYS[\&quot;Онлайн жазылу жүйесі&lt;br/&gt;[Бағдарламалық жүйе]\&quot;]\n  PUSH[\&quot;Firebase Cloud Messaging&lt;br/&gt;[Сыртқы жүйе]\&quot;]\n  SMS[\&quot;SMS шлюзі&lt;br/&gt;[Сыртқы жүйе]\&quot;]\n  K --&gt;|\&quot;Қызмет іздейді, жазылады, бас тартады\&quot;| SYS\n  A --&gt;|\&quot;Қызметтер мен кестені басқарады, жазбаларды көреді\&quot;| SYS\n  SYS --&gt;|\&quot;Push хабарлама жібереді\&quot;| PUSH\n  SYS --&gt;|\&quot;Растау кодын жібереді\&quot;| SMS\n  PUSH --&gt;|\&quot;Хабарламаны клиент телефонына жеткізеді\&quot;| K&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="TgkgXbthlC5bLJfa1aMe-197">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Клиент&#xa;[Адам]" mermaidId="n:K" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Клиент&#xa;[Адам]" id="TgkgXbthlC5bLJfa1aMe-198">
+          <mxCell parent="TgkgXbthlC5bLJfa1aMe-197" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="50" y="594" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Компания әкімшісі&#xa;[Адам]" mermaidId="n:A" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Компания әкімшісі&#xa;[Адам]" id="TgkgXbthlC5bLJfa1aMe-199">
+          <mxCell parent="TgkgXbthlC5bLJfa1aMe-197" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="190" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Онлайн жазылу жүйесі&#xa;[Бағдарламалық жүйе]" mermaidId="n:SYS" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Онлайн жазылу жүйесі&#xa;[Бағдарламалық жүйе]" id="TgkgXbthlC5bLJfa1aMe-200">
+          <mxCell parent="TgkgXbthlC5bLJfa1aMe-197" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="108" width="152" x="190" y="198" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Firebase Cloud Messaging&#xa;[Сыртқы жүйе]" mermaidId="n:PUSH" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Firebase Cloud Messaging&#xa;[Сыртқы жүйе]" id="TgkgXbthlC5bLJfa1aMe-201">
+          <mxCell parent="TgkgXbthlC5bLJfa1aMe-197" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="87" width="152" x="190" y="406" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="SMS шлюзі&#xa;[Сыртқы жүйе]" mermaidId="n:SMS" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="SMS шлюзі&#xa;[Сыртқы жүйе]" id="TgkgXbthlC5bLJfa1aMe-202">
+          <mxCell parent="TgkgXbthlC5bLJfa1aMe-197" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="152" x="382" y="406" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Қызмет іздейді, жазылады, бас тартады" mermaidId="e:K-&gt;SYS#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.35;exitY=0;entryX=0.28;entryY=0.99;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="Қызмет іздейді, жазылады, бас тартады" id="TgkgXbthlC5bLJfa1aMe-203">
+          <mxCell edge="1" parent="TgkgXbthlC5bLJfa1aMe-197" source="TgkgXbthlC5bLJfa1aMe-198" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.35;exitY=0;entryX=0.28;entryY=0.99;strokeWidth=2;targetPerimeterSpacing=4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="TgkgXbthlC5bLJfa1aMe-200">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="104" y="574" />
+                <mxPoint x="30" y="574" />
+                <mxPoint x="30" y="543" />
+                <mxPoint x="30" y="356" />
+                <mxPoint x="30" y="325" />
+                <mxPoint x="233" y="325" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="Қызметтер мен кестені басқарады, жазбаларды көреді" mermaidId="e:A-&gt;SYS#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="Қызметтер мен кестені басқарады, жазбаларды көреді" id="TgkgXbthlC5bLJfa1aMe-204">
+          <mxCell edge="1" parent="TgkgXbthlC5bLJfa1aMe-197" source="TgkgXbthlC5bLJfa1aMe-199" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="TgkgXbthlC5bLJfa1aMe-200">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="Push хабарлама жібереді" mermaidId="e:SYS-&gt;PUSH#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="Push хабарлама жібереді" id="TgkgXbthlC5bLJfa1aMe-205">
+          <mxCell edge="1" parent="TgkgXbthlC5bLJfa1aMe-197" source="TgkgXbthlC5bLJfa1aMe-200" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="TgkgXbthlC5bLJfa1aMe-201">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="Растау кодын жібереді" mermaidId="e:SYS-&gt;SMS#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.72;exitY=0.99;entryX=0.5;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="Растау кодын жібереді" id="TgkgXbthlC5bLJfa1aMe-206">
+          <mxCell edge="1" parent="TgkgXbthlC5bLJfa1aMe-197" source="TgkgXbthlC5bLJfa1aMe-200" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.72;exitY=0.99;entryX=0.5;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="TgkgXbthlC5bLJfa1aMe-202">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="299" y="325" />
+                <mxPoint x="458" y="325" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="Хабарламаны клиент телефонына жеткізеді" mermaidId="e:PUSH-&gt;K#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.5;exitY=1;entryX=0.64;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="Хабарламаны клиент телефонына жеткізеді" id="TgkgXbthlC5bLJfa1aMe-207">
+          <mxCell edge="1" parent="TgkgXbthlC5bLJfa1aMe-197" source="TgkgXbthlC5bLJfa1aMe-201" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=14;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.5;exitY=1;entryX=0.64;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" target="TgkgXbthlC5bLJfa1aMe-198">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="266" y="574" />
+                <mxPoint x="148" y="574" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
